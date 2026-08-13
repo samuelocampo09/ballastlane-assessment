@@ -1,0 +1,12 @@
+{
+  "company": "Ballast Lane",
+  "assessment": "Java - Ballast Lane - Technical Interview Exercise - V2",
+  "candidate": "Samuel Ocampo",
+  "project_path": "2026-08-12_Ballast_Lane_Assessment",
+  "status": "ready_for_review",
+  "demo_credentials": {
+    "username": "demo",
+    "password": "demo123"
+  },
+  "notes": "Public GitHub repo still needs to be created and pushed by the candidate."
+}

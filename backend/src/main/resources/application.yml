@@ -1,0 +1,40 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: pokemon-api
+  datasource:
+    url: jdbc:h2:file:./data/pokemon;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=500,expireAfterWrite=10m
+
+pokeapi:
+  base-url: https://pokeapi.co/api/v2
+
+app:
+  jwt:
+    secret: BallastLanePokemonInterviewSecretKeyMustBeLongEnoughForHS256Security2026
+    expiration-ms: 86400000
+  cors:
+    allowed-origins: http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000,http://localhost,http://127.0.0.1
+
+logging:
+  level:
+    com.ballastlane.pokemon: INFO

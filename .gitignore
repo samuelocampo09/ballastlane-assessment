@@ -1,0 +1,9 @@
+.tools/
+**/data/
+backend/data/
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+bla_assessment_text.txt

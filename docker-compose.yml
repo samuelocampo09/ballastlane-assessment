@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports:
+      - "80:80"
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:h2:file:/app/data/pokemon;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE
+    volumes:
+      - pokemon-data:/app/data
+
+volumes:
+  pokemon-data:
